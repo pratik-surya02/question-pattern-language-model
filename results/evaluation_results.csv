@@ -1,0 +1,4 @@
+Model,Perplexity,Next Word Accuracy (%)
+1-gram,444.9869,8.71
+2-gram,361.6469,25.77
+3-gram,1559.8545,30.6

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="760" height="320" fill="#ffffff" rx="10"/>
+  <!-- Panel 1: Perplexity -->
+  <text x="190" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937">Held-out perplexity (lower is better)</text>
+  <line x1="50" y1="260" x2="340" y2="260" stroke="#9ca3af"/>
+  <rect x="75" y="204.4" width="60" height="55.6" fill="#93c5fd" rx="4"/>
+  <rect x="165" y="214.8" width="60" height="45.2" fill="#2563eb" rx="4"/>
+  <rect x="255" y="65" width="60" height="195" fill="#93c5fd" rx="4"/>
+  <text x="105" y="196" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2937">444.99</text>
+  <text x="195" y="206" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">361.65</text>
+  <text x="285" y="57" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2937">1,559.85</text>
+  <text x="105" y="280" text-anchor="middle" font-size="13" fill="#374151">Unigram</text>
+  <text x="195" y="280" text-anchor="middle" font-size="13" fill="#374151">Bigram</text>
+  <text x="285" y="280" text-anchor="middle" font-size="13" fill="#374151">Trigram</text>
+  <text x="195" y="305" text-anchor="middle" font-size="12" fill="#2563eb">Bigram: 18.7% lower than unigram</text>
+  <!-- Panel 2: Accuracy -->
+  <text x="570" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2937">Next-word accuracy (higher is better)</text>
+  <line x1="430" y1="260" x2="720" y2="260" stroke="#9ca3af"/>
+  <rect x="455" y="210.2" width="60" height="49.8" fill="#86efac" rx="4"/>
+  <rect x="545" y="112.7" width="60" height="147.3" fill="#86efac" rx="4"/>
+  <rect x="635" y="85.1" width="60" height="174.9" fill="#16a34a" rx="4"/>
+  <text x="485" y="202" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2937">8.71%</text>
+  <text x="575" y="104" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2937">25.77%</text>
+  <text x="665" y="77" text-anchor="middle" font-size="13" font-weight="700" fill="#16a34a">30.60%</text>
+  <text x="485" y="280" text-anchor="middle" font-size="13" fill="#374151">Unigram</text>
+  <text x="575" y="280" text-anchor="middle" font-size="13" fill="#374151">Bigram</text>
+  <text x="665" y="280" text-anchor="middle" font-size="13" fill="#374151">Trigram</text>
+  <text x="575" y="305" text-anchor="middle" font-size="12" fill="#16a34a">Trigram: 3.5× the unigram baseline</text>
+</svg>

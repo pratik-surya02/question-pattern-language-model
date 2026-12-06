@@ -1,0 +1,23 @@
+QUESTION PATTERN LANGUAGE MODEL EVALUATION
+==================================================
+
+Dataset: GLUE Quora Question Pairs (QQP)
+Training questions: 100000
+Validation questions: 10000
+Random seed: 42
+Minimum word frequency: 2
+Smoothing method: Laplace (Add-One)
+N-gram models: [1, 2, 3]
+
+Model: 1-gram
+Perplexity: 444.9869
+Next-word accuracy: 8.71%
+
+Model: 2-gram
+Perplexity: 361.6469
+Next-word accuracy: 25.77%
+
+Model: 3-gram
+Perplexity: 1559.8545
+Next-word accuracy: 30.60%
+

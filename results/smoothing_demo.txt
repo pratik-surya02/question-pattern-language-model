@@ -1,0 +1,14 @@
+LAPLACE SMOOTHING DEMONSTRATION
+=============================================
+
+Context: the
+Unseen next word: 0's
+Observed bigram count: 0
+Context count: 46840
+Vocabulary size: 19949
+
+Formula: P(word | context) = (C(context, word) + 1) / (C(context) + V)
+
+Calculation: (0 + 1) / (46840 + 19949)
+Smoothed probability: 0.0000149725
+Probability is greater than zero: True
